@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="230" viewBox="0 0 495 230" role="img" aria-label="Linguagens mais usadas nos repositórios públicos">
+  <rect width="494" height="229" x="0.5" y="0.5" rx="8" fill="#282a36" stroke="#44475a"/>
+  <text x="24" y="38" fill="#f8f8f2" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Linguagens mais usadas</text>
+  <g>
+        <circle cx="29" cy="64" r="5" fill="#bd93f9"/>
+        <text x="42" y="68" fill="#f8f8f2" font-family="Arial,sans-serif" font-size="12">Java</text>
+        <rect x="190" y="55" width="230" height="8" rx="4" fill="#44475a"/>
+        <rect x="190" y="55" width="102.99640141524175" height="8" rx="4" fill="#bd93f9"/>
+        <text x="462" y="68" text-anchor="end" fill="#c5c8d3" font-family="Arial,sans-serif" font-size="11">44.8%</text>
+      </g><g>
+        <circle cx="29" cy="89" r="5" fill="#8be9fd"/>
+        <text x="42" y="93" fill="#f8f8f2" font-family="Arial,sans-serif" font-size="12">CSS</text>
+        <rect x="190" y="80" width="230" height="8" rx="4" fill="#44475a"/>
+        <rect x="190" y="80" width="29.587624362855617" height="8" rx="4" fill="#8be9fd"/>
+        <text x="462" y="93" text-anchor="end" fill="#c5c8d3" font-family="Arial,sans-serif" font-size="11">12.9%</text>
+      </g><g>
+        <circle cx="29" cy="114" r="5" fill="#50fa7b"/>
+        <text x="42" y="118" fill="#f8f8f2" font-family="Arial,sans-serif" font-size="12">HTML</text>
+        <rect x="190" y="105" width="230" height="8" rx="4" fill="#44475a"/>
+        <rect x="190" y="105" width="28.375092820638606" height="8" rx="4" fill="#50fa7b"/>
+        <text x="462" y="118" text-anchor="end" fill="#c5c8d3" font-family="Arial,sans-serif" font-size="11">12.3%</text>
+      </g><g>
+        <circle cx="29" cy="139" r="5" fill="#ff79c6"/>
+        <text x="42" y="143" fill="#f8f8f2" font-family="Arial,sans-serif" font-size="12">TypeScript</text>
+        <rect x="190" y="130" width="230" height="8" rx="4" fill="#44475a"/>
+        <rect x="190" y="130" width="26.899807470675402" height="8" rx="4" fill="#ff79c6"/>
+        <text x="462" y="143" text-anchor="end" fill="#c5c8d3" font-family="Arial,sans-serif" font-size="11">11.7%</text>
+      </g><g>
+        <circle cx="29" cy="164" r="5" fill="#f1fa8c"/>
+        <text x="42" y="168" fill="#f8f8f2" font-family="Arial,sans-serif" font-size="12">JavaScript</text>
+        <rect x="190" y="155" width="230" height="8" rx="4" fill="#44475a"/>
+        <rect x="190" y="155" width="24.177214339234656" height="8" rx="4" fill="#f1fa8c"/>
+        <text x="462" y="168" text-anchor="end" fill="#c5c8d3" font-family="Arial,sans-serif" font-size="11">10.5%</text>
+      </g><g>
+        <circle cx="29" cy="189" r="5" fill="#ffb86c"/>
+        <text x="42" y="193" fill="#f8f8f2" font-family="Arial,sans-serif" font-size="12">C++</text>
+        <rect x="190" y="180" width="230" height="8" rx="4" fill="#44475a"/>
+        <rect x="190" y="180" width="17.963859591353987" height="8" rx="4" fill="#ffb86c"/>
+        <text x="462" y="193" text-anchor="end" fill="#c5c8d3" font-family="Arial,sans-serif" font-size="11">7.8%</text>
+      </g>
+</svg>
