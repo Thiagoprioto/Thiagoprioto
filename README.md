@@ -54,4 +54,4 @@ Busco minha primeira oportunidade como **Desenvolvedor Java Júnior** para apren
 
 ---
 
-![Snake animation](https://github.com/Thiagoprioto/Thiagoprioto/blob/output/github-contribution-grid-snake.gif)
+![Snake animation](https://raw.githubusercontent.com/Thiagoprioto/Thiagoprioto/output/ocean.gif)
