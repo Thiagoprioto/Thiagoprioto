@@ -48,8 +48,8 @@ Busco minha primeira oportunidade como **Desenvolvedor Java Júnior** para apren
 ## 📊 Estatísticas
 
 <div align="center">
-  <img height="180" alt="Estatísticas do GitHub" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Thiagoprioto&show_icons=true&theme=dracula&include_all_commits=true&locale=pt-br"/>
-  <img height="180" alt="Tecnologias mais usadas" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Thiagoprioto&layout=compact&theme=dracula&langs_count=8&custom_title=Tecnologias"/>
+  <img height="220" alt="Estatísticas do GitHub" src="https://raw.githubusercontent.com/Thiagoprioto/Thiagoprioto/output/stats.svg"/>
+  <img height="220" alt="Linguagens mais usadas" src="https://raw.githubusercontent.com/Thiagoprioto/Thiagoprioto/output/top-langs.svg"/>
 </div>
 
 ---
