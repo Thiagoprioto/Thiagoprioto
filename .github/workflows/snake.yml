@@ -34,10 +34,11 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Generate GitHub profile statistics
-        run: chmod -R u+w dist && node .github/scripts/generate-stats.mjs
+        run: node .github/scripts/generate-stats.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
+          OUTPUT_DIRECTORY: stats-dist
       # Step 3: Deploy the generated files to the 'output' branch
       - name: Deploy to Output Branch
         uses: peaceiris/actions-gh-pages@v3
@@ -47,3 +48,11 @@ jobs:
           publish_branch: output
           # Optionally, you can set a custom commit message
           commit_message: "Update snake animation [skip ci]"
+      - name: Deploy profile statistics
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./stats-dist
+          publish_branch: output
+          keep_files: true
+          commit_message: "Update profile statistics [skip ci]"
