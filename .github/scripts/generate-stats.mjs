@@ -3,6 +3,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 const owner = process.env.GITHUB_REPOSITORY_OWNER;
 const token = process.env.GITHUB_TOKEN;
 const outputDirectory = process.env.OUTPUT_DIRECTORY ?? "dist";
+const excludedLanguages = new Set(["C#", "Jupyter Notebook"]);
 
 if (!owner || !token) {
   throw new Error("GITHUB_REPOSITORY_OWNER and GITHUB_TOKEN are required.");
@@ -49,6 +50,9 @@ async function getLanguageTotals(repositories) {
       const languages = await response.json();
 
       for (const [language, bytes] of Object.entries(languages)) {
+        if (excludedLanguages.has(language)) {
+          continue;
+        }
         totals.set(language, (totals.get(language) ?? 0) + bytes);
       }
     }

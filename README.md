@@ -48,8 +48,8 @@ Busco minha primeira oportunidade como **Desenvolvedor Java Júnior** para apren
 ## 📊 Estatísticas
 
 <div align="center">
-  <img height="220" alt="Estatísticas do GitHub" src="https://raw.githubusercontent.com/Thiagoprioto/Thiagoprioto/output/stats.svg"/>
-  <img height="220" alt="Linguagens mais usadas" src="https://raw.githubusercontent.com/Thiagoprioto/Thiagoprioto/output/top-langs.svg"/>
+  <img width="48%" alt="Estatísticas do GitHub" src="https://raw.githubusercontent.com/Thiagoprioto/Thiagoprioto/output/stats.svg"/>
+  <img width="48%" alt="Linguagens mais usadas" src="https://raw.githubusercontent.com/Thiagoprioto/Thiagoprioto/output/top-langs.svg"/>
 </div>
 
 ---
